@@ -43,7 +43,6 @@ journal = {Pattern Recognition},
 volume = {180},
 pages = {114010},
 year = {2026},
-issn = {0031-3203},
 doi = {https://doi.org/10.1016/j.patcog.2026.114010},
 author = {Jian-Sheng Wu and Yuan-Tong Cheng and Weidong Min and Wei-Shi Zheng},
 }
