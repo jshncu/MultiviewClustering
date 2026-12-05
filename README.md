@@ -24,7 +24,7 @@ This package includes the proposed multi-view data clustering methods. The code 
 
  **_TNAGL (Tensorized Noise-aware Anchor Graph Learning with Deep Complementary Information Propagation for Scalable Multi-view Clustering )_** 
 
-@article{DNMF_TNAGL_Wu_2026, title={Tensorized Noise-aware Anchor Graph Learning with Deep Complementary Information Propagation for Scalable Multi-view Clustering}, author={*****}, journal={****}, volume={***}, pages={****}, year={****}, publisher={IEEE}, doi={****}, }
+@article{DNMF_TNAGL_Wu_2026, title={Tensorized Noise-aware Anchor Graph Learning with Deep Complementary Information Propagation for Scalable Multi-view Clustering}, author={Wu, Jian-Sheng and Zhao, Sang-Qi and Min, Weidong and Zheng, Wei-Shi}, journal={IEEE Transactions on Multimedia}, volume={28}, pages={10195-10204}, year={2026}, publisher={IEEE}, doi={https://doi.org/10.1109/TMM.2026.3700776}, }
 
 4、Method 4: DCMGAL 
   Run the python script "main.m" in the folder "DCMGAL" to get the clustering result.
@@ -32,4 +32,19 @@ This package includes the proposed multi-view data clustering methods. The code 
  **_DCMGAL (Dual Contrastive Learning with Graph Masking: A Self-Supervised Framework for Multi-View Clustering: https://doi.org/10.1016/j.neunet.2026.108894 )_** 
 
 @article{DLMVC_DCMGAL_Wu_2026, title={Dual Contrastive Learning with Graph Masking: A Self-Supervised Framework for Multi-View Clustering}, author={Wu, Jian-Sheng and Wen-Ting, Li and Wu, Jun-Yun and Min, Weidong}, journal={Neural Networks}, volume={***}, pages={108894}, year={2026}, publisher={Elsevier}, doi={https://doi.org/10.1016/j.neunet.2026.108894}, }
+
+5、Method 5: A2KGF
+
+ **_A2KGF (Dual-level data-anchor association learning via k-partite graph factorization for multi-view clustering: https://doi.org/10.1016/j.patcog.2026.114010 )_** 
+ 
+@article{MVC_A2KGF_Wu_2026,
+title = {Dual-level data-anchor association learning via k-partite graph factorization for multi-view clustering},
+journal = {Pattern Recognition},
+volume = {180},
+pages = {114010},
+year = {2026},
+issn = {0031-3203},
+doi = {https://doi.org/10.1016/j.patcog.2026.114010},
+author = {Jian-Sheng Wu and Yuan-Tong Cheng and Weidong Min and Wei-Shi Zheng},
+}
 
